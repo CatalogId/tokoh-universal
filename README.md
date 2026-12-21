@@ -76,19 +76,6 @@ git add .
 git commit -m "docs: tambah README.md dan berkas halaman tokoh universal"
 git push origin main
 
-
-Cara Mengaktifkan GitHub Pages (Opsional)
-
-Buka repositori CatalogId/tokoh-universal di GitHub.
-
-Masuk ke Settings → Pages.
-
-Pada bagian Build and deployment, pilih Source: Deploy from a branch.
-
-Pilih branch main dan folder / (root), lalu klik Save.
-
-Tunggu beberapa saat hingga tautan https://catalogid.github.io/tokoh-universal/ aktif (tambahkan nama file, misalnya gita_wirjawan_universal.html, atau salin salah satu file sebagai index.html agar langsung terbuka di alamat utama).
-
 Cara Membuat Edisi Tokoh Baru
 
 Duplikasi salah satu berkas HTML (misalnya gita_wirjawan_universal.html) menjadi nama_tokoh_universal.html.
