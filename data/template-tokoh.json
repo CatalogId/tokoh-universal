@@ -1,131 +1,24 @@
 {
-  "name": "Nama Tokoh Anda",
+  "name": "Nama Tokoh",
   "slug": "nama-tokoh",
   "narrativeMode": "living",
-  "audioPreset": "calm",
-  "statusBadge": "Tokoh Hidup · [Kota, Tahun Lahir] — Sekarang",
-  "domain": "Bidang Utama (Edukasi / Sains / Seni / Sosial / Teknologi)",
-  "pitch": "“Jelaskan masa kecil Anda sampai ke posisi terbaru.” — Ringkasan perjalanan tokoh dalam 1–2 kalimat.",
-  "listLede": "Mulai dari Master Prompt untuk berdiskusi menggunakan kerangka berpikir tokoh ini, lalu jelajahi skill, agen AI, dan arsip terverifikasi.",
-  "masterSummary": "Tempel Master Prompt ini ke Gemini, ChatGPT, Claude, atau AI lokal.",
-  "audioNote": "Audio disintesis langsung lewat Web Audio API dengan preset 'calm'. Ganti ke 'piano' atau 'stoic' sesuai karakter tokoh.",
+  "statusBadge": "Tokoh Hidup · Masa Kecil hingga Posisi Terbaru",
+  "domain": "Bidang Keahlian / Gerakan",
   "metric": {
-    "label": "Metrik Utama / Jangkauan",
+    "label": "Metrik Awal",
+    "targetDisplay": "1 Jt+",
     "targetNumber": 1000000,
-    "sub": "Keterangan singkat mengenai pencapaian terverifikasi"
+    "sub": "Keterangan singkat jangkauan atau capaian terverifikasi"
   },
-  "scenes": [],
   "acts": [
     "Pembuka",
     "Masa Kecil",
-    "Pendidikan & Titik Balik",
+    "Pendidikan",
     "Karya Awal",
-    "Skala & Dampak",
-    "Prinsip Utama",
+    "Titik Balik",
+    "Pilar Gagasan",
     "Posisi Terbaru",
     "Toolkit AI Terbuka"
   ],
-  "shots": [
-    {
-      "act": 0,
-      "scene": 0,
-      "zoom": 1.02,
-      "sfx": "piano",
-      "cap": "Pertanyaan pembuka untuk Tokoh Hidup.",
-      "say": [
-        "top l|Jelaskan *masa kecil* Anda,",
-        "low c|sampai ke *posisi terbaru.*"
-      ]
-    },
-    {
-      "act": 1,
-      "scene": 0,
-      "zoom": 1.05,
-      "sfx": "bell",
-      "cap": "Tambahkan fakta masa kecil dan keluarga di sini.",
-      "say": [
-        "top l|Awal *perjalanan,*",
-        "low c|akar *gagasan.*"
-      ]
-    },
-    {
-      "act": 4,
-      "scene": 0,
-      "zoom": 1.08,
-      "sfx": "rise",
-      "big": "metric",
-      "cap": "Tampilkan angka jangkauan atau dampak nyata.",
-      "say": [
-        "low c|Satu langkah. *Dampak luas.*"
-      ]
-    },
-    {
-      "act": 7,
-      "scene": 0,
-      "zoom": 1.1,
-      "sfx": "glow",
-      "cap": "Seluruh pemikiran siap digunakan sebagai prompt AI.",
-      "say": [
-        "top l|Semua *nalarnya,*",
-        "low c|siap di *AI Anda.*"
-      ]
-    }
-  ],
-  "masterPrompt": "Anda adalah mitra berpikir yang menggunakan kerangka gagasan [NAMA TOKOH]. Anda bukan tokoh tersebut secara pribadi. Fokuslah pada kejelasan logika, bukti terverifikasi, dan empati.",
-  "skillMd": "---\nname: nama-tokoh-toolkit\ndescription: Kerangka berpikir universal.\n---\n# Prinsip Inti\n1. Tambahkan prinsip pertama.\n2. Tambahkan prinsip kedua.",
-  "categories": [
-    {
-      "key": "prompt",
-      "label": "Prompt"
-    },
-    {
-      "key": "skill",
-      "label": "Skill"
-    },
-    {
-      "key": "agent",
-      "label": "Agent"
-    },
-    {
-      "key": "video",
-      "label": "Video & Karya"
-    },
-    {
-      "key": "archive",
-      "label": "Arsip & Liputan"
-    }
-  ],
-  "items": [
-    {
-      "id": "p-contoh",
-      "kind": "prompt",
-      "kindLabel": "Prompt",
-      "title": "Contoh Task Prompt Universal",
-      "by": "Prompt · Siap Tempel",
-      "stars": "★ Inti",
-      "what": "Ganti teks ini dengan prompt spesifik berdasarkan metode berpikir tokoh.",
-      "note": "Sumber rujukan: tulis link/judul referensi terverifikasi.",
-      "act": 0,
-      "body": "Tuliskan isi prompt lengkap di sini."
-    },
-    {
-      "id": "r-contoh",
-      "kind": "archive",
-      "kindLabel": "Arsip & Liputan",
-      "title": "Contoh Tautan Arsip Terverifikasi",
-      "by": "Sumber Primer",
-      "stars": "Arsip",
-      "what": "Tambahkan tautan Wikipedia, wawancara resmi, buku, atau jurnal ilmiah.",
-      "note": "Pastikan seluruh tautan sudah diverifikasi.",
-      "act": 1,
-      "url": "https://github.com/CatalogId",
-      "body": "Ringkasan sumber arsip."
-    }
-  ],
-  "sources": [
-    {
-      "label": "GitHub CatalogId",
-      "url": "https://github.com/CatalogId"
-    }
-  ]
+  "shots": []
 }
