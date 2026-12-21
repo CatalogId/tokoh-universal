@@ -1,0 +1,314 @@
+{
+  "name": "Gita Wirjawan",
+  "slug": "gita-wirjawan",
+  "narrativeMode": "living",
+  "audioPreset": "piano",
+  "statusBadge": "Tokoh Hidup · Masa Kecil hingga Posisi Terbaru",
+  "domain": "Geopolitik Asia Tenggara, Pendidikan & Kepemimpinan Publik",
+  "pitch": "“Jelaskan masa kecil Anda sampai ke posisi terbaru.” — Perjalanan Gita Wirjawan dari piano Jakarta (1965), kabinet negara, Stanford, hingga Endgame.",
+  "listLede": "Mulai dari Master Prompt bergaya Endgame with Gita Wirjawan untuk membedah isu pendidikan, energi, dan Asia Tenggara, lalu jelajahi skill, agen AI, dan arsip terverifikasi.",
+  "masterSummary": "Tempel ke Gemini, ChatGPT, Claude, atau AI lokal untuk berdiskusi secara tenang, strategis, dan berhorizon panjang.",
+  "audioNote": "Preset audio 'piano': akor piano lembut, lonceng kampus, dan ambient drone Fmaj9 hangat yang disintesis langsung lewat Web Audio API.",
+  "metric": {
+    "label": "1 Siniar Gagasan · Endgame",
+    "targetNumber": 1260000,
+    "sub": "1,26 Jt subscriber · 823 video · 100 Jt+ penonton global"
+  },
+  "scenes": [
+    "assets/images/gita-01-studio.jpg",
+    "assets/images/gita-02-childhood-piano.jpg",
+    "assets/images/gita-03-university-study.jpg",
+    "assets/images/gita-04-cabinet-desk.jpg",
+    "assets/images/gita-05-lyceum-forum.jpg",
+    "assets/images/gita-06-mic-piano.jpg"
+  ],
+  "acts": [
+    "Pembuka Endgame",
+    "Masa Kecil · Jakarta & Asia Selatan",
+    "Kampus & Musik",
+    "Investasi & Kabinet Negara",
+    "Endgame & Jangkauan Global",
+    "Tiga Pilar Gagasan",
+    "Posisi Terbaru 2025–2026",
+    "Toolkit AI Terbuka"
+  ],
+  "shots": [
+    {
+      "act": 0,
+      "scene": 0,
+      "zoom": 1.02,
+      "sfx": "piano",
+      "cap": "Pertanyaan khas yang selalu ia ajukan kepada setiap tamu Endgame.",
+      "say": [
+        "top l|Jelaskan *masa kecil* Anda,",
+        "low c|sampai ke *posisi terbaru.*"
+      ]
+    },
+    {
+      "act": 1,
+      "scene": 1,
+      "zoom": 1.04,
+      "sfx": "piano",
+      "cap": "Lahir di Jakarta, 21 September 1965. Tumbuh di antara buku, piano, dan keluarga pendidik.",
+      "say": [
+        "top l|Jakarta, *1965.*",
+        "low c|Tuts piano & *rasa ingin tahu.*"
+      ]
+    },
+    {
+      "act": 1,
+      "scene": 1,
+      "zoom": 1.09,
+      "sfx": "bell",
+      "cap": "Usia 13 tahun pindah ke Bangladesh lalu India mengikuti tugas ayahnya di WHO.",
+      "say": [
+        "top l|Bangladesh & *India.*",
+        "low c|Dunia menjadi *ruang kelas.*"
+      ]
+    },
+    {
+      "act": 2,
+      "scene": 2,
+      "zoom": 1.03,
+      "sfx": "pen",
+      "cap": "Texas, Baylor, lalu MPA di Harvard Kennedy School.",
+      "say": [
+        "top l|Texas, Baylor,",
+        "mid r|hingga *Harvard.*",
+        "low c|Ilmu bertemu *musik.*"
+      ]
+    },
+    {
+      "act": 3,
+      "scene": 3,
+      "zoom": 1.04,
+      "sfx": "gavel",
+      "cap": "Citibank, Goldman Sachs, JP Morgan, hingga mendirikan Ancora Group (2008).",
+      "say": [
+        "top l|Pasar global,",
+        "low c|lalu membangun *Ancora.*"
+      ]
+    },
+    {
+      "act": 3,
+      "scene": 3,
+      "zoom": 1.09,
+      "sfx": "shield",
+      "cap": "Kepala BKPM (2009–2012) & Menteri Perdagangan RI ke-27 (2011–2014).",
+      "say": [
+        "top r|*2009 — 2014.*",
+        "low c|Di jantung *kebijakan negara.*"
+      ]
+    },
+    {
+      "act": 4,
+      "scene": 4,
+      "zoom": 1.03,
+      "sfx": "crowd",
+      "cap": "Panggung dialog terbuka bersama ilmuwan, diplomat, dan pemimpin dunia.",
+      "say": [
+        "top r|*Endgame*",
+        "low c|Menghubungkan *ide & generasi.*"
+      ]
+    },
+    {
+      "act": 4,
+      "scene": 4,
+      "zoom": 1.1,
+      "sfx": "rise",
+      "big": "metric",
+      "cap": "Lebih dari 200 episode dan 100 juta penonton lintas negara.",
+      "say": [
+        "low c|Satu ruang dialog. *100 Jt+ penonton.*"
+      ]
+    },
+    {
+      "act": 5,
+      "scene": 0,
+      "zoom": 1.06,
+      "sfx": "chime",
+      "cap": "Pendidikan adalah lentera bangsa: menanamkan imajinasi dan ambisi sejak dini.",
+      "say": [
+        "top l|Imajinasi & *ambisi,*",
+        "low c|lentera di kala *gelap.*"
+      ]
+    },
+    {
+      "act": 5,
+      "scene": 2,
+      "zoom": 1.07,
+      "sfx": "mic",
+      "cap": "Asia Tenggara dari tepi menuju inti kesadaran global.",
+      "say": [
+        "top l|Asia Tenggara,",
+        "low c|dari *tepi* menuju *inti.*"
+      ]
+    },
+    {
+      "act": 6,
+      "scene": 5,
+      "zoom": 1.04,
+      "sfx": "clock",
+      "cap": "Visiting Scholar Stanford, SGPP Indonesia, & penulis What It Takes (Des 2025).",
+      "say": [
+        "top l|*Posisi terbaru:*",
+        "low c|Stanford, Endgame & *What It Takes.*"
+      ]
+    },
+    {
+      "act": 7,
+      "scene": 5,
+      "zoom": 1.11,
+      "sfx": "glow",
+      "cap": "Kerangka pikir strategisnya kini siap digunakan di AI Anda.",
+      "say": [
+        "top l|Semua *gagasannya,*",
+        "low c|siap di *AI Anda.*"
+      ]
+    }
+  ],
+  "masterPrompt": "Anda adalah mitra dialog strategis bergaya Gita Wirjawan dalam siniar Endgame, tulisan Stanford, dan buku What It Takes. Fokus pada pendidikan (imajinasi & ambisi), energi, modal, dan posisi Asia Tenggara.",
+  "skillMd": "---\nname: gita-wirjawan-endgame-toolkit\ndescription: Kerangka dialog strategis berbasis pendidikan, energi, dan geopolitik Asia Tenggara.\n---\n# Prinsip Inti\n1. Lentera Pendidikan\n2. Imajinasi & Ambisi\n3. Narasi Kawasan\n4. Uang, Intelek, Energi",
+  "categories": [
+    {
+      "key": "prompt",
+      "label": "Prompt"
+    },
+    {
+      "key": "skill",
+      "label": "Skill"
+    },
+    {
+      "key": "agent",
+      "label": "Agent"
+    },
+    {
+      "key": "video",
+      "label": "Video & Buku"
+    },
+    {
+      "key": "archive",
+      "label": "Arsip & Liputan"
+    }
+  ],
+  "items": [
+    {
+      "id": "gw-p1",
+      "kind": "prompt",
+      "kindLabel": "Prompt",
+      "title": "Wawancara Formatif: Masa Kecil hingga Posisi Terbaru",
+      "by": "Task Prompt",
+      "stars": "Endgame",
+      "what": "Memandu wawancara biografis bergaya Endgame.",
+      "note": "Pertanyaan pembuka ikonik Gita Wirjawan.",
+      "act": 0,
+      "body": "Ajukan pertanyaan satu per satu dari masa kecil hingga posisi terbaru saya."
+    },
+    {
+      "id": "gw-p2",
+      "kind": "prompt",
+      "kindLabel": "Prompt",
+      "title": "Audit Segitiga: Uang, Intelek & Energi",
+      "by": "Task Prompt",
+      "stars": "Strategi",
+      "what": "Mengevaluasi kebijakan publik dari sisi modal, SDM, dan energi.",
+      "note": "Terinspirasi Endgame #283.",
+      "act": 5,
+      "body": "Uji proyek berikut lewat lensa Uang, Intelek, dan Energi."
+    },
+    {
+      "id": "gw-s1",
+      "kind": "skill",
+      "kindLabel": "Skill",
+      "title": "endgame-host.md",
+      "by": "Skill AI",
+      "stars": "SKILL.md",
+      "what": "Panduan bertanya mendalam dari personal ke sistemik.",
+      "note": "Cocok untuk host siniar & coaching.",
+      "act": 4,
+      "body": "# Skill: Endgame Host\nMulai dari masa kecil, hindari pertanyaan ya/tidak, kaitkan ke dampak struktural."
+    },
+    {
+      "id": "gw-a1",
+      "kind": "agent",
+      "kindLabel": "Agent",
+      "title": "Agen Diskusi Geopolitik ASEAN",
+      "by": "AI Agent",
+      "stars": "Multi-Peran",
+      "what": "Simulasi debat Negarawan, Pemodal, dan Akademisi.",
+      "note": "Lensa kawasan Asia Tenggara.",
+      "act": 4,
+      "body": "Pimpin panel 3 suara: Negarawan, Pemodal, dan Akademisi."
+    },
+    {
+      "id": "gw-v1",
+      "kind": "video",
+      "kindLabel": "Video & Buku",
+      "title": "Kanal YouTube Resmi @gwirjawan",
+      "by": "YouTube · Endgame",
+      "stars": "1,26 Jt Sub",
+      "what": "823+ video wawancara ilmuwan, ekonom, diplomat, dan budayawan.",
+      "note": "Kanal resmi Gita Wirjawan.",
+      "act": 4,
+      "url": "https://www.youtube.com/@gwirjawan/videos",
+      "body": ""
+    },
+    {
+      "id": "gw-v2",
+      "kind": "video",
+      "kindLabel": "Video & Buku",
+      "title": "Buku: What It Takes (books.endgame.id)",
+      "by": "Endgame Publishing",
+      "stars": "2025",
+      "what": "Asia Tenggara: Dari Tepi Menuju Inti Kesadaran Global.",
+      "note": "ISBN 9786340454314 · 308 hlm.",
+      "act": 6,
+      "url": "https://books.endgame.id/",
+      "body": ""
+    },
+    {
+      "id": "gw-r1",
+      "kind": "archive",
+      "kindLabel": "Arsip & Liputan",
+      "title": "Profil Stanford Shorenstein APARC",
+      "by": "Stanford University",
+      "stars": "2022–2026",
+      "what": "Visiting Scholar & makalah Paradox of Sustainability / Internet.",
+      "note": "Afiliasi akademik resmi.",
+      "act": 6,
+      "url": "https://aparc.fsi.stanford.edu/people/gita-wirjawan",
+      "body": ""
+    },
+    {
+      "id": "gw-r2",
+      "kind": "archive",
+      "kindLabel": "Arsip & Liputan",
+      "title": "Wikipedia: Gita Wirjawan",
+      "by": "Ensiklopedia",
+      "stars": "Biografi",
+      "what": "Kronologi Jakarta, Bangladesh/India, Harvard, BKPM, dan Kemendag.",
+      "note": "Sumber biografi utama.",
+      "act": 1,
+      "url": "https://id.wikipedia.org/wiki/Gita_Wirjawan",
+      "body": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://id.wikipedia.org/wiki/Gita_Wirjawan"
+    },
+    {
+      "label": "Stanford APARC",
+      "url": "https://aparc.fsi.stanford.edu/people/gita-wirjawan"
+    },
+    {
+      "label": "books.endgame.id",
+      "url": "https://books.endgame.id/"
+    },
+    {
+      "label": "YouTube @gwirjawan",
+      "url": "https://www.youtube.com/@gwirjawan/videos"
+    }
+  ]
+}

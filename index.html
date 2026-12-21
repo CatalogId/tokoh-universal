@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>tokoh.md · Kerangka Tokoh Universal</title>
+  <meta name="description" content="Kerangka web universal bergaya hft.md untuk mendokumentasikan tokoh hidup maupun tokoh yang sudah wafat lintas bidang — lengkap dengan film gulir 8 babak, mesin audio Web Audio API, Master Prompt, SKILL.md, dan arsip terverifikasi." />
+  <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0e1311" media="(prefers-color-scheme: dark)" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/theme.css" />
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var t = localStorage.getItem('tokoh-theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="promo">
+    <span class="promo-badge">TEMPLATE UNIVERSAL</span>
+    <span id="promo-text">Memuat profil tokoh...</span>
+    <a href="#list">Langsung ke daftar toolkit &amp; arsip</a>
+  </div>
+
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="#om-tour">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>tokoh.md</span>
+        <small id="brand-slug">/ universal</small>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#om-tour">Film Gulir</a>
+        <a href="#master">Master Prompt</a>
+        <a href="#list">Toolkit &amp; Arsip</a>
+        <a href="#sources">Sumber &amp; Audio</a>
+      </nav>
+      <div class="nav-right">
+        <select id="figure-switcher" class="figure-select" aria-label="Pilih contoh tokoh">
+          <option value="data/examples/gita-wirjawan.json">Gita Wirjawan (Hidup)</option>
+          <option value="data/examples/ferry-irwandi.json">Ferry Irwandi (Hidup)</option>
+          <option value="data/template-tokoh.json">Template Kosong (Universal)</option>
+        </select>
+        <button type="button" class="theme-btn" id="theme-btn" aria-label="Ganti tema terang atau gelap" title="Ganti tema">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+        </button>
+        <a class="nav-start" href="#master">Salin Prompt</a>
+        <button type="button" class="menu-btn" id="menu-btn" aria-label="Buka menu navigasi" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="menu-sheet" id="menu-sheet">
+      <a href="#om-tour">Film Gulir (8 Babak)</a>
+      <a href="#master">Master Prompt &amp; SKILL.md</a>
+      <a href="#list">Toolkit &amp; Arsip</a>
+      <a href="#sources">Sumber &amp; Mesin Audio</a>
+    </div>
+  </header>
+
+  <section class="om-tour is-live" id="om-tour" aria-label="Film gulir tokoh universal" style="--u: 8.368;">
+    <div class="om-stage is-wide is-ready" id="om-stage" data-act="0">
+      <canvas class="om-bg" id="om-bg" aria-hidden="true"></canvas>
+      <canvas class="om-gl" id="om-gl" aria-hidden="true"></canvas>
+      <div class="om-poster" aria-hidden="true"></div>
+
+      <div class="om-frame" id="om-frame">
+        <img class="om-frame-bg" id="om-frame-bg" alt="" hidden />
+
+        <div class="om-top">
+          <i class="om-bar"><i id="om-bar"></i></i>
+          <p class="om-actline">
+            <b id="om-actn">01</b>
+            <span id="om-actl">Pembuka</span>
+            <em id="om-shot">1 / 12</em>
+          </p>
+        </div>
+
+        <header class="om-hero" id="om-hero">
+          <p class="om-eyebrow" id="om-eyebrow"><i></i><span>Memuat...</span></p>
+          <h1 id="om-title">Tokoh Universal</h1>
+          <p class="om-pitch" id="om-pitch"></p>
+        </header>
+
+        <div class="om-money" id="om-money" hidden aria-hidden="true">
+          <small id="om-money-label"></small>
+          <b id="om-money-n">1</b>
+          <span id="om-money-sub"></span>
+        </div>
+
+        <div class="om-cap" id="om-cap" aria-live="polite"></div>
+
+        <div class="om-ctas" id="om-ctas" hidden>
+          <button type="button" class="om-go" id="om-copy-master">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Salin Master Prompt AI</span>
+          </button>
+          <a class="om-jump" href="#list">Jelajahi Toolkit &amp; Arsip ↓</a>
+        </div>
+      </div>
+
+      <div class="om-hint" id="om-hint">Gulir perlahan · Aktifkan audio di kanan bawah</div>
+
+      <div class="om-tools">
+        <a class="om-skip" href="#list">Lewati ke daftar</a>
+        <button type="button" class="om-ic" id="om-sound" aria-label="Audio aktif. Klik untuk mematikan" aria-pressed="true" title="Audio Efek &amp; Ambient Tokoh">
+          <svg class="icon" id="om-sound-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+          </svg>
+        </button>
+        <button type="button" class="om-ic" id="om-menu-open" aria-label="Buka daftar 8 babak" title="Daftar Babak">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h10"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal Daftar Babak -->
+  <div class="om-menu" id="om-menu" role="dialog" aria-modal="true" aria-labelledby="om-menu-title">
+    <div class="om-menu-box">
+      <div class="om-menu-hd">
+        <h3 id="om-menu-title">Lompat ke Babak Film</h3>
+        <button type="button" class="om-x" id="om-menu-close" aria-label="Tutup menu">✕</button>
+      </div>
+      <div class="om-acts-list" id="om-acts-list"></div>
+    </div>
+  </div>
+
+  <!-- Modal Detail Kartu -->
+  <div class="om-card" id="om-card" role="dialog" aria-modal="true" aria-labelledby="om-card-title">
+    <div class="om-card-box">
+      <div class="om-card-top">
+        <div>
+          <p class="om-card-k" id="om-card-k"></p>
+          <h3 class="om-card-title" id="om-card-title"></h3>
+        </div>
+        <button type="button" class="om-x" id="om-card-close" aria-label="Tutup detail">✕</button>
+      </div>
+      <p id="om-card-desc" style="margin:0;color:var(--muted);font-size:14px;"></p>
+      <pre class="om-card-body" id="om-card-body"></pre>
+      <div class="om-card-actions">
+        <button type="button" class="btn-primary" id="om-card-copy">Salin Teks</button>
+        <a class="btn-ghost" id="om-card-ext" href="#list" target="_blank" rel="noopener noreferrer" hidden>Buka Sumber Asli ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="om-toast" id="om-toast" role="status" aria-live="polite"></div>
+
+  <main class="wb-body" id="list">
+    <div class="wb-hero" id="master">
+      <header class="wb-head">
+        <p class="eyebrow" id="list-eyebrow">Daftar Lengkap</p>
+        <h2 class="wb-h" id="list-heading">Semua gagasan, dalam teks siap pakai</h2>
+        <p class="wb-lede" id="list-lede"></p>
+      </header>
+
+      <div class="wb-master">
+        <p class="wb-master-k">Master Prompt · Bekerja di Gemini, ChatGPT, Claude, atau AI lokal</p>
+        <p class="wb-master-t" id="master-summary"></p>
+        <details class="wb-peek">
+          <summary>Baca isi Master Prompt terlebih dahulu</summary>
+          <pre id="master-prompt-text"></pre>
+        </details>
+        <div class="wb-master-btns">
+          <button type="button" class="btn-primary" id="btn-copy-master">Salin Master Prompt</button>
+          <button type="button" class="btn-ghost" id="btn-dl-skill">Unduh SKILL.md</button>
+        </div>
+      </div>
+
+      <div class="wb-agen">
+        <div>
+          <strong>Arsitektur Tokoh Universal (2 Mode):</strong> Gunakan <code>"narrativeMode": "living"</code> untuk alur <b>Tokoh Hidup</b> (<i>“Jelaskan masa kecil Anda sampai ke posisi terbaru”</i>) atau <code>"memorial"</code> untuk alur <b>Tokoh yang Sudah Wafat</b> (<i>In memoriam</i>).
+        </div>
+        <span>Cukup tambah file JSON di <code>data/examples/</code>.</span>
+      </div>
+    </div>
+
+    <div class="wb-bar">
+      <input type="search" class="wb-search" id="wb-search" placeholder="Cari prompt, skill, agen, video, atau arsip..." aria-label="Cari di daftar toolkit" />
+      <div class="wb-chips" id="wb-chips" role="group" aria-label="Filter kategori"></div>
+    </div>
+
+    <p class="wb-count" id="wb-count"></p>
+    <div class="wb-list" id="wb-list"></div>
+
+    <section class="wb-notes" id="sources">
+      <div>
+        <h4>Tentang Mesin Audio Web</h4>
+        <p id="note-audio"></p>
+      </div>
+      <div>
+        <h4>Sumber Biografi &amp; Arsip</h4>
+        <p id="note-sources"></p>
+      </div>
+      <div>
+        <h4>Catatan Metodologi &amp; Lisensi</h4>
+        <p>Kerangka kode ini berlisensi MIT dan bebas digunakan ulang untuk tokoh siapa saja lintas bidang dan era. Seluruh prompt bersifat alat bantu berpikir, bukan pernyataan resmi tokoh terkait.</p>
+      </div>
+    </section>
+
+    <div class="wb-end">
+      <b>Parameter URL:</b> Buka <code>index.html?tokoh=data/examples/ferry-irwandi.json</code> untuk langsung menampilkan profil lain tanpa mengubah kode HTML.
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>tokoh.md · Kerangka Tokoh Universal · github.com/CatalogId</span>
+    <span id="foot-meta">Mode: Universal Dual-Mode</span>
+  </footer>
+
+  <script src="assets/js/audio-engine.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

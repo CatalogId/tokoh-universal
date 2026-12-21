@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tokoh Universal Configuration",
+  "type": "object",
+  "required": [
+    "name",
+    "slug",
+    "narrativeMode",
+    "statusBadge",
+    "domain",
+    "acts",
+    "shots",
+    "masterPrompt",
+    "items"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nama lengkap tokoh."
+    },
+    "slug": {
+      "type": "string",
+      "description": "Identifier URL ramah (lowercase-hyphen)."
+    },
+    "narrativeMode": {
+      "type": "string",
+      "enum": [
+        "living",
+        "memorial"
+      ],
+      "description": "living = alur Masa Kecil ke Posisi Terbaru; memorial = alur In memoriam."
+    },
+    "audioPreset": {
+      "type": "string",
+      "enum": [
+        "piano",
+        "stoic",
+        "calm"
+      ]
+    },
+    "statusBadge": {
+      "type": "string"
+    },
+    "domain": {
+      "type": "string"
+    },
+    "pitch": {
+      "type": "string"
+    },
+    "metric": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "targetNumber": {
+          "type": "number"
+        },
+        "sub": {
+          "type": "string"
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "acts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    }
+  }
+}

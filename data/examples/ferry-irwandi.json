@@ -1,0 +1,226 @@
+{
+  "name": "Ferry Irwandi",
+  "slug": "ferry-irwandi",
+  "narrativeMode": "living",
+  "audioPreset": "stoic",
+  "statusBadge": "Tokoh Hidup · Masa Kecil hingga Posisi Terbaru",
+  "domain": "Filsafat Praktis, Logika Publik & Literasi Sipil",
+  "pitch": "“Jelaskan masa kecil Anda sampai ke posisi terbaru.” — Perjalanan Ferry Irwandi dari Jambi (1991) hingga Malaka Project & toolkit AI gratis.",
+  "listLede": "Mulai dari Master Prompt berbasis Stoikisme dan Madilog, lalu jelajahi skill, agen AI, dan arsip publik Ferry Irwandi.",
+  "masterSummary": "Tempel ke Gemini, ChatGPT, Claude, atau AI lokal untuk memisahkan fakta, asumsi, dan kendali diri.",
+  "audioNote": "Preset audio 'stoic': nada D-Dorian tenang, ketukan logika Madilog, dan efek rana kamera.",
+  "metric": {
+    "label": "1 Kanal Gagasan · 2023",
+    "targetNumber": 2450000,
+    "sub": "2,45 Jt subscriber & 113 Jt+ tayangan Malaka"
+  },
+  "scenes": [
+    "assets/images/ferry-01-studio.jpg",
+    "assets/images/ferry-02-childhood-jambi.jpg",
+    "assets/images/ferry-03-camera-journal.jpg",
+    "assets/images/ferry-04-malaka-roundtable.jpg",
+    "assets/images/ferry-05-mic-spotlight.jpg"
+  ],
+  "acts": [
+    "Pembuka Podcast",
+    "Masa Kecil · Jambi",
+    "Kampus & Titik Balik",
+    "Kamera Negara",
+    "Malaka Project",
+    "Tiga Pilar Nalar",
+    "Posisi Terbaru 2025–2026",
+    "Toolkit AI Terbuka"
+  ],
+  "shots": [
+    {
+      "act": 0,
+      "scene": 0,
+      "zoom": 1.02,
+      "sfx": "pen",
+      "cap": "Pertanyaan pembuka: dari mana semuanya bermula?",
+      "say": [
+        "top l|Jelaskan *masa kecil* Anda,",
+        "low c|sampai ke *posisi terbaru.*"
+      ]
+    },
+    {
+      "act": 1,
+      "scene": 1,
+      "zoom": 1.04,
+      "sfx": "bell",
+      "cap": "Jambi, 16 Desember 1991. Tumbuh di rumah dosen hukum tata negara.",
+      "say": [
+        "top l|Jambi, *1991.*",
+        "low c|Buku hukum & *sketsa seni.*"
+      ]
+    },
+    {
+      "act": 2,
+      "scene": 2,
+      "zoom": 1.04,
+      "sfx": "shutter",
+      "cap": "PKN STAN, klub teater SCENE, lulus lalu S2 Australia.",
+      "say": [
+        "top l|PKN STAN & *SCENE,*",
+        "low c|lulus lalu S2 *Australia.*"
+      ]
+    },
+    {
+      "act": 3,
+      "scene": 2,
+      "zoom": 1.09,
+      "sfx": "steps",
+      "cap": "10 tahun videografer Kemenkeu; mundur November 2022 demi independensi.",
+      "say": [
+        "top r|*Nov 2022.*",
+        "low c|Melepas status demi *independensi.*"
+      ]
+    },
+    {
+      "act": 4,
+      "scene": 3,
+      "zoom": 1.06,
+      "sfx": "rise",
+      "big": "metric",
+      "cap": "Malaka Project & jutaan audiens berpikir kritis.",
+      "say": [
+        "low c|Satu suara. *Jutaan dialog.*"
+      ]
+    },
+    {
+      "act": 5,
+      "scene": 0,
+      "zoom": 1.06,
+      "sfx": "shield",
+      "cap": "Stoikisme sejak 2017 & logika Madilog.",
+      "say": [
+        "top l|Kendalikan *pikiran,*",
+        "low c|uji dengan *bukti.*"
+      ]
+    },
+    {
+      "act": 6,
+      "scene": 4,
+      "zoom": 1.04,
+      "sfx": "clock",
+      "cap": "Posisi terbaru 2025–2026: CEO Malaka & advokasi ruang sipil.",
+      "say": [
+        "top l|*Posisi terbaru:*",
+        "low c|Ide tak bisa *dibungkam.*"
+      ]
+    },
+    {
+      "act": 7,
+      "scene": 4,
+      "zoom": 1.11,
+      "sfx": "glow",
+      "cap": "Seluruh pola pikir siap dipakai di AI Anda.",
+      "say": [
+        "top l|Semua *nalarnya,*",
+        "low c|siap di *AI Anda.*"
+      ]
+    }
+  ],
+  "masterPrompt": "Anda adalah mitra berpikir kritis yang bernalar dengan kerangka Stoikisme praktis dan logika Madilog (Materialisme, Dialektika, Logika).",
+  "skillMd": "---\nname: ferry-irwandi-nalar-toolkit\ndescription: Kerangka berpikir kritis berbasis Stoikisme dan Madilog.\n---\n# Prinsip Inti\n1. Dikotomi Kendali\n2. Anti-Logika Mistika\n3. Independensi & Bukti",
+  "categories": [
+    {
+      "key": "prompt",
+      "label": "Prompt"
+    },
+    {
+      "key": "skill",
+      "label": "Skill"
+    },
+    {
+      "key": "agent",
+      "label": "Agent"
+    },
+    {
+      "key": "video",
+      "label": "Video & Podcast"
+    },
+    {
+      "key": "archive",
+      "label": "Arsip & Liputan"
+    }
+  ],
+  "items": [
+    {
+      "id": "fi-p1",
+      "kind": "prompt",
+      "kindLabel": "Prompt",
+      "title": "Audit Sesat Pikir & Logika Mistika",
+      "by": "Task Prompt",
+      "stars": "Logika",
+      "what": "Mendeteksi sesat pikir dalam klaim viral.",
+      "note": "Pendekatan Madilog.",
+      "act": 5,
+      "body": "Bedah argumen berikut dan daftar sesat pikirnya."
+    },
+    {
+      "id": "fi-s1",
+      "kind": "skill",
+      "kindLabel": "Skill",
+      "title": "stoic-triage.md",
+      "by": "Skill AI",
+      "stars": "SKILL.md",
+      "what": "Filter masalah lewat Dikotomi Kendali Stoik.",
+      "note": "Praktik sejak 2017.",
+      "act": 5,
+      "body": "# Skill: Stoic Triage\nPisahkan Dalam Kendali vs Di Luar Kendali."
+    },
+    {
+      "id": "fi-a1",
+      "kind": "agent",
+      "kindLabel": "Agent",
+      "title": "Agen Moderator Dialektis",
+      "by": "AI Agent",
+      "stars": "Multi-Peran",
+      "what": "Debat 3 suara: Empiris, Stoik, Kritikus Kebijakan.",
+      "note": "Simulasi diskusi Malaka.",
+      "act": 4,
+      "body": "Pimpin panel Empiris, Stoik, dan Kritikus Kebijakan."
+    },
+    {
+      "id": "fi-v1",
+      "kind": "video",
+      "kindLabel": "Video & Podcast",
+      "title": "Kanal YouTube Resmi @ferryirwandi",
+      "by": "YouTube",
+      "stars": "2,45 Jt Sub",
+      "what": "Ratusan video edukasi politik, Stoikisme, dan ekonomi publik.",
+      "note": "Kanal utama.",
+      "act": 4,
+      "url": "https://m.youtube.com/@ferryirwandi/about",
+      "body": ""
+    },
+    {
+      "id": "fi-r1",
+      "kind": "archive",
+      "kindLabel": "Arsip & Liputan",
+      "title": "Wikipedia: Ferry Irwandi",
+      "by": "Ensiklopedia",
+      "stars": "Biografi",
+      "what": "Kronologi Jambi, PKN STAN, Kemenkeu, dan Malaka Project.",
+      "note": "Sumber utama.",
+      "act": 1,
+      "url": "https://id.wikipedia.org/wiki/Ferry_Irwandi",
+      "body": ""
+    }
+  ],
+  "sources": [
+    {
+      "label": "Wikipedia",
+      "url": "https://id.wikipedia.org/wiki/Ferry_Irwandi"
+    },
+    {
+      "label": "Malaka Project",
+      "url": "https://id.wikipedia.org/wiki/Malaka_Project"
+    },
+    {
+      "label": "Tirto.id",
+      "url": "https://tirto.id/profil-ferry-irwandi-ceo-malaka-project-rekam-jejak-karier-hhqa"
+    }
+  ]
+}
