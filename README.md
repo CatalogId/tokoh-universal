@@ -1,72 +1,114 @@
-# tokoh.md — Kerangka Kode Tokoh Universal
+Tokoh Universal (tokoh.md)
 
-Kerangka web statis (HTML + CSS + JS murni, tanpa *build step* atau dependensi npm) untuk mendokumentasikan **tokoh hidup maupun tokoh yang sudah wafat** lintas bidang (pendidikan, filsafat, seni, sains, teknologi, maupun kebijakan publik), terinspirasi dari struktur visual `hft.md`.
+Template halaman web interaktif satu berkas (HTML/CSS/JS mandiri) bergaya editorial hft.md untuk mendokumentasikan gagasan, perjalanan hidup, Master Prompt, SKILL.md, agent AI, dan arsip terverifikasi dari tokoh-tokoh lintas bidang dan era—tidak terpaku pada tokoh lawas maupun bidang keuangan.
 
-Cocok disimpan langsung ke repository baru Anda di `https://github.com/CatalogId` dan dipublikasikan gratis menggunakan **GitHub Pages**.
+Fitur Utama
 
-## Fitur Utama
+Dual-Mode Narasi (FIGURE_CONFIG.narrativeMode)
 
-- **Dual-Mode Narasi (`narrativeMode`)**:
-  - `"living"` — untuk **Tokoh Hidup**, mengikuti alur wawancara khas siniar *Endgame*: *"Jelaskan masa kecil Anda sampai ke posisi terbaru."*
-  - `"memorial"` — untuk **Tokoh yang Sudah Wafat**, mengikuti model *In memoriam* seperti halaman contoh `hft.md`.
-- **Scroll Film 8 Babak**: Transisi *cross-fade*, *zoom* halus, *progress bar*, penghitung metrik utama, dan modal lompat babak.
-- **Mesin Audio Web (`assets/js/audio-engine.js`)**: Sintesis audio langsung dengan Web Audio API (tanpa file `.mp3` eksternal) dengan 3 preset: `piano`, `stoic`, dan `calm`.
-- **Toolkit AI Siap Pakai**: Blok Master Prompt (*Copy*), tombol unduh `SKILL.md`, bilah pencarian *real-time*, filter kategori (*chips*), dan modal detail kartu.
-- **100% Berbasis JSON**: Untuk menambah tokoh baru, cukup duplikasi satu file JSON di `data/examples/` tanpa menyentuh kode HTML/CSS/JS.
+"living" (Tokoh Hidup): Alur scroll film 8 babak mengikuti pola wawancara siniar Endgame — "Jelaskan masa kecil Anda sampai ke posisi terbaru."
 
-## Struktur Folder
+"memorial" (Tokoh Wafat): Alur In memoriam 8 babak mengikuti model halaman contoh hft.md.
 
-```text
+Scroll Film Interaktif (8 Babak / 12 Shot)
+
+Dilengkapi ilustrasi latar transisi cross-fade dan efek zoom halus, progress bar, kotak metrik utama, dan menu lompat babak.
+
+Mesin Audio Tematik (Web Audio API)
+
+Tombol audio (#om-sound) menghasilkan efek suara tematik dan ambient drone lembut langsung di peramban tanpa memerlukan berkas .mp3/.wav eksternal.
+
+Toolkit AI Siap Pakai
+
+Blok Master Prompt (salin cepat), unduhan SKILL.md, pencarian real-time, filter kategori (Prompt, Skill, Agent, Video & Buku, Arsip & Liputan), dan modal detail untuk setiap kartu.
+
+Tanpa Build Step: Cukup satu berkas .html per tokoh; langsung jalan di peramban dan mudah di-hosting di GitHub Pages.
+
+Struktur Repositori yang Direkomendasikan
+
 tokoh-universal/
-├── index.html                        # Engine utama (dukung ?tokoh=<path-json>)
-├── assets/
-│   ├── css/theme.css                 # Sistem desain terang/gelap & scroll film
-│   ├── js/audio-engine.js            # Synthesizer Web Audio API (piano/stoic/calm)
-│   ├── js/app.js                     # Renderer dinamis JSON -> UI
-│   └── images/                       # Ilustrasi editorial (Gita & Ferry siap pakai)
-├── data/
-│   ├── schema.json                   # Skema validasi konfigurasi tokoh
-│   ├── template-tokoh.json           # Template kosong untuk tokoh baru
-│   └── examples/
-│       ├── gita-wirjawan.json        # Contoh lengkap: Gita Wirjawan
-│       └── ferry-irwandi.json        # Contoh lengkap: Ferry Irwandi
-├── .github/workflows/deploy-pages.yml
-├── .gitignore
-├── LICENSE
-└── README.md
-```
+├── README.md
+├── index.html                        # Halaman utama / katalog edisi tokoh
+├── gita_wirjawan_universal.html      # Edisi Gita Wirjawan (Endgame, Pendidikan & Geopolitik)
+└── ferry_irwandi_universal.html      # Edisi Ferry Irwandi (Stoikisme, Madilog & Malaka Project)
 
-## Cara Mengunggah ke GitHub (`CatalogId`)
 
-1. Ekstrak arsip `tokoh-universal-github.zip`.
-2. Buat repository baru (misalnya `tokoh-universal`) di `https://github.com/CatalogId`.
-3. Jalankan perintah berikut dari dalam folder hasil ekstrak:
+Catatan: Jika Anda mengunduh berkas .html dari pratinjau, seluruh ilustrasi sudah tertanam (embedded sebagai base64), sehingga tidak perlu mengunggah folder gambar terpisah agar tampil utuh.
 
-```bash
+Cara Menjalankan Secara Lokal
+
+Unduh atau clone repositori:
+
+git clone https://github.com/CatalogId/tokoh-universal.git
+cd tokoh-universal
+
+
+Buka langsung berkas gita_wirjawan_universal.html atau ferry_irwandi_universal.html di peramban (Chrome, Edge, Safari, Firefox).
+
+Klik tombol Audio di pojok kanan bawah jika ingin mengaktifkan suara efek dan ambient pad, lalu gulir perlahan melewati ke-8 babak film.
+
+Cara Mengunggah Proyek ke GitHub (CatalogId/tokoh-universal)
+
+Jika repositori di GitHub masih kosong:
+
+# 1. Masuk ke folder tempat Anda menyimpan berkas HTML & README.md
+cd path/ke/folder-tokoh-universal
+
+# 2. Inisialisasi Git
 git init
-git add .
-git commit -m "Initial commit: kerangka tokoh.md universal"
 git branch -M main
+
+# 3. Tambahkan semua berkas dan buat commit pertama
+git add .
+git commit -m "feat: inisialisasi template tokoh universal dan edisi perdana"
+
+# 4. Hubungkan ke repositori GitHub Anda dan unggah
 git remote add origin https://github.com/CatalogId/tokoh-universal.git
 git push -u origin main
-```
 
-4. Aktifkan GitHub Pages di **Settings → Pages → Source: GitHub Actions**. Situs akan aktif otomatis di:
-   `https://catalogid.github.io/tokoh-universal/`
 
-## Cara Menjalankan di Lokal
+Jika repositori sudah memiliki isi (misalnya commit awal di GitHub):
 
-Karena `fetch()` memuat file `.json`, jalankan lewat server lokal sederhana:
+git clone https://github.com/CatalogId/tokoh-universal.git
+cd tokoh-universal
+# Salin berkas HTML dan README.md ke dalam folder ini, lalu jalankan:
+git add .
+git commit -m "docs: tambah README.md dan berkas halaman tokoh universal"
+git push origin main
 
-```bash
-python3 -m http.server 8000
-# Buka http://localhost:8000
-# Atau buka langsung contoh tertentu:
-# http://localhost:8000/?tokoh=data/examples/ferry-irwandi.json
-```
 
-## Menambah Tokoh Baru
+Cara Mengaktifkan GitHub Pages (Opsional)
 
-1. Salin `data/template-tokoh.json` menjadi `data/examples/nama-tokoh.json`.
-2. Isi `name`, `slug`, `narrativeMode` (`"living"` atau `"memorial"`), `audioPreset`, `scenes` (path gambar di `assets/images/`), `acts`, `shots`, `masterPrompt`, `skillMd`, `items`, dan `sources`.
-3. Tambahkan `<option>` baru di `<select id="figure-switcher">` pada `index.html`.
+Buka repositori CatalogId/tokoh-universal di GitHub.
+
+Masuk ke Settings → Pages.
+
+Pada bagian Build and deployment, pilih Source: Deploy from a branch.
+
+Pilih branch main dan folder / (root), lalu klik Save.
+
+Tunggu beberapa saat hingga tautan https://catalogid.github.io/tokoh-universal/ aktif (tambahkan nama file, misalnya gita_wirjawan_universal.html, atau salin salah satu file sebagai index.html agar langsung terbuka di alamat utama).
+
+Cara Membuat Edisi Tokoh Baru
+
+Duplikasi salah satu berkas HTML (misalnya gita_wirjawan_universal.html) menjadi nama_tokoh_universal.html.
+
+Ubah objek konfigurasi FIGURE_CONFIG di dalam tag <script>:
+
+name, slug, domain, dan statusBadge.
+
+narrativeMode: pilih "living" (masa kecil → posisi terbaru) atau "memorial" (In memoriam).
+
+scenes: URL gambar atau data URI ilustrasi per babak.
+
+acts & shots: judul 8 babak, takarir 12 shot, dan nama efek suara (sfx).
+
+Perbarui variabel MASTER_PROMPT, SKILL_MD, serta daftar ITEMS dengan tautan sumber yang sudah terverifikasi.
+
+Uji di peramban (tema terang/gelap, filter kategori, tombol salin, tombol unduh SKILL.md, dan tombol audio).
+
+Catatan Etika & Atribusi
+
+Seluruh prompt, skill, dan agent disusun sebagai alat bantu berpikir berdasarkan karya dan pernyataan publik masing-masing tokoh—bukan pernyataan resmi atau suara pribadi tokoh yang bersangkutan.
+
+Pastikan setiap fakta biografis, angka, dan tautan arsip selalu merujuk pada sumber primer yang dapat diverifikasi.
